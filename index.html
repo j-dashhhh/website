@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarap Manapak Haring Ina</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">Music Player Kuno</div>
+
+        <div class="menu">
+            <div class="menu-item active">Home</div>
+            <div class="menu-item">Artists</div>
+            <div class="menu-item">Library</div>
+            <div class="menu-item">Profile</div>
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+
+            <div>
+                <h1 class="welcome-title">
+                    Welcome Enzo 👋
+                </h1>
+
+                <p class="welcome-sub">
+                    Here's your albums and playlist that you left.
+                </p>
+            </div>
+
+            <div class="top-actions">
+
+                <!-- SEARCH -->
+                <div class="search-box">
+
+                    <input type="text" id="searchInput" placeholder="Search music, artists...">
+
+                    <div class="search-results" id="searchResults"></div>
+
+                </div>
+
+                <!-- NOTIFICATION -->
+                <div class="notif-wrapper">
+
+                    <span class="icon" id="notifBtn">🔔</span>
+
+                    <div class="notif-panel" id="notifPanel">
+
+                        <h3>Notifications</h3>
+
+                        <div class="notif-item">
+                            🎵 Drake - Hotline Bling added to recent
+                        </div>
+
+                        <div class="notif-item">
+                            ❤️ Billie Jean added to favorites
+                        </div>
+
+                        <div class="notif-item">
+                            🔥 New playlist updated
+                        </div>
+
+                        <div class="notif-item">
+                            🎧 Last played: The Weeknd
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SETTINGS -->
+                <div class="settings-wrapper">
+                    <span class="icon" id="settingsBtn">⚙️</span>
+
+                    <div class="settings-panel" id="settingsPanel">
+
+                        <h3>Settings</h3>
+
+                        <div class="setting-item">
+                            <label>Dark Mode</label>
+                            <input type="checkbox" id="darkModeToggle">
+                        </div>
+
+                        <div class="setting-item">
+                            <label>Autoplay</label>
+                            <input type="checkbox" id="autoplayToggle" checked>
+                        </div>
+
+                        <div class="setting-item">
+                            <label>Wave FX</label>
+                            <input type="checkbox" id="waveToggle" checked>
+                        </div>
+
+                        <button id="closeSettings">Close</button>
+
+                    </div>
+                </div>
+
+                <!-- PROFILE -->
+                <div class="profile-wrapper">
+
+                    <div class="profile" id="profileBtn">
+                        <img src="pics/pfp.gif">
+                        <span>Enzo</span>
+                    </div>
+
+                    <div class="profile-panel" id="profilePanel">
+
+                        <div class="profile-item">👤 My Profile</div>
+                        <div class="profile-item">🎵 Your Playlist</div>
+                        <div class="profile-item">⚙ Account Settings</div>
+                        <div class="profile-item logout">🚪 Logout</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ALBUMS -->
+        <section class="grid" id="albumGrid"></section>
+
+        <!-- PANELS -->
+        <div class="music-panels">
+
+            <div class="card queue-card">
+                <h3>Queue</h3>
+                <div id="queueList"></div>
+            </div>
+
+            <div class="card fav-card">
+                <h3>Favorites ❤️</h3>
+                <div id="favList"></div>
+            </div>
+
+            <div class="card recent-card">
+                <h3>Recent ⏱</h3>
+                <div id="recentList"></div>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+<!-- PLAYER -->
+<div class="now-playing">
+    <img id="npImage">
+
+    <div class="np-info">
+
+        <h3 id="npTitle">Not Playing</h3>
+        <p id="npArtist">—</p>
+
+        <input type="range" id="progressBar">
+
+        <div class="time">
+            <span id="currentTime">0:00</span> /
+            <span id="duration">0:00</span>
+
+            <div class="wave" id="wave">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                
+            </div>
+        </div>
+
+    </div>
+
+    <div class="player-controls">
+        <button id="prevBtn">⏮</button>
+        <button id="playPauseBtn">▶</button>
+        <button id="nextBtn">⏭</button>
+        <button id="shuffleBtn">↳↰</button>
+    </div>  
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
